@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="uz" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Clock Project</title>
+    <script src="https://unpkg.com/@tailwindcss/browser@4"></script>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5.0.0-beta.8/daisyui.css" rel="stylesheet" type="text/css" />
+</head>
+<body class="bg-base-300 h-screen flex flex-col items-center justify-center transition-all duration-500">
+
+    <div class="absolute top-5 right-5">
+        <button onclick="toggleTheme()" class="btn btn-circle btn-outline btn-primary">
+            <span id="theme-icon">🌙</span>
+        </button>
+    </div>
+
+    <div class="card bg-base-100 shadow-2xl p-10 border-b-8 border-primary group hover:scale-105 transition-transform duration-300">
+        <h2 class="text-center text-gray-500 tracking-[0.2em] font-bold mb-4 uppercase text-sm">Hozirgi vaqt</h2>
+        
+        <div class="flex items-center justify-center gap-4">
+            <div class="flex flex-col items-center">
+                <div id="hour" class="text-6xl font-black text-primary bg-base-200 p-4 rounded-lg w-24 text-center">00</div>
+                <span class="text-xs mt-2 opacity-50 uppercase font-bold">Soat</span>
+            </div>
+            
+            <div class="text-4xl font-bold animate-pulse text-primary">:</div>
+
+            <div class="flex flex-col items-center">
+                <div id="minute" class="text-6xl font-black text-primary bg-base-200 p-4 rounded-lg w-24 text-center">00</div>
+                <span class="text-xs mt-2 opacity-50 uppercase font-bold">Minut</span>
+            </div>
+
+            <div class="text-4xl font-bold animate-pulse text-primary">:</div>
+
+            <div class="flex flex-col items-center">
+                <div id="second" class="text-6xl font-black text-secondary bg-base-200 p-4 rounded-lg w-24 text-center">00</div>
+                <span class="text-xs mt-2 opacity-50 uppercase font-bold">Sekund</span>
+            </div>
+        </div>
+
+        <div id="full-date" class="mt-8 text-center font-medium text-base-content/70 italic">
+            ... yuklanmoqda
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
